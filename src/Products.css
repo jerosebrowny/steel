@@ -1,0 +1,77 @@
+/* src/Products.css */
+
+.products-page {
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Different designs for each card */
+.card-style1, .card-style2, .card-style3,
+.card-style4, .card-style5, .card-style6 {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  background: white;
+}
+
+.card-style1 { border-left: 5px solid steelblue; }
+.card-style2 { background: linear-gradient(135deg, #f0f0f0, #dfe9f3); }
+.card-style3 { border: 2px dashed #555; }
+.card-style4 { background: #fff8e7; }
+.card-style5 { transform: rotate(-1deg); }
+.card-style6 { background: #e8f7ff; }
+
+.card-style1:hover,
+.card-style2:hover,
+.card-style3:hover,
+.card-style4:hover,
+.card-style5:hover,
+.card-style6:hover {
+  transform: scale(1.05);
+}
+
+.products-grid img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.products-grid h3 {
+  margin: 10px 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.products-grid p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.products-grid button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: steelblue;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.products-grid button:hover {
+  background: darkblue;
+}
